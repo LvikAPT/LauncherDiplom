@@ -1,0 +1,13 @@
+  ╨Ю╨┐╤А╨╡╨┤╨╡╨╗╨╡╨╜╨╕╨╡ ╨┐╤А╨╛╨╡╨║╤В╨╛╨▓ ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П...
+  ╨Т╤Б╨╡ ╨┐╤А╨╛╨╡╨║╤В╤Л ╨╛╨▒╨╜╨╛╨▓╨╗╨╡╨╜╤Л ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П.
+C:\Users\SystemX\Desktop\Diplom\Launcher\Models\GameDbContext.cs(41,10): warning CS1030: #warning: "To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.' [C:\Users\SystemX\Desktop\Diplom\Launcher\Launcher.csproj]
+C:\Users\SystemX\Desktop\Diplom\Launcher\LauncherSettings.cs(21,14): error CS1061: "IConfigurationBuilder" ╨╜╨╡ ╤Б╨╛╨┤╨╡╤А╨╢╨╕╤В ╨╛╨┐╤А╨╡╨┤╨╡╨╗╨╡╨╜╨╕╤П "AddEnvironmentVariables", ╨╕ ╨╜╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М ╨╜╨░╨╣╤В╨╕ ╨┤╨╛╤Б╤В╤Г╨┐╨╜╤Л╨╣ ╨╝╨╡╤В╨╛╨┤ ╤А╨░╤Б╤И╨╕╤А╨╡╨╜╨╕╤П "AddEnvironmentVariables", ╨┐╤А╨╕╨╜╨╕╨╝╨░╤О╤Й╨╕╨╣ ╤В╨╕╨┐ "IConfigurationBuilder" ╨▓ ╨║╨░╤З╨╡╤Б╤В╨▓╨╡ ╨┐╨╡╤А╨▓╨╛╨│╨╛ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В╨░ (╨▓╨╛╨╖╨╝╨╛╨╢╨╜╨╛, ╨┐╤А╨╛╨┐╤Г╤Й╨╡╨╜╨░ ╨┤╨╕╤А╨╡╨║╤В╨╕╨▓╨░ using ╨╕╨╗╨╕ ╤Б╤Б╤Л╨╗╨║╨░ ╨╜╨░ ╤Б╨▒╨╛╤А╨║╤Г). [C:\Users\SystemX\Desktop\Diplom\Launcher\Launcher.csproj]
+
+╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+
+C:\Users\SystemX\Desktop\Diplom\Launcher\Models\GameDbContext.cs(41,10): warning CS1030: #warning: "To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.' [C:\Users\SystemX\Desktop\Diplom\Launcher\Launcher.csproj]
+C:\Users\SystemX\Desktop\Diplom\Launcher\LauncherSettings.cs(21,14): error CS1061: "IConfigurationBuilder" ╨╜╨╡ ╤Б╨╛╨┤╨╡╤А╨╢╨╕╤В ╨╛╨┐╤А╨╡╨┤╨╡╨╗╨╡╨╜╨╕╤П "AddEnvironmentVariables", ╨╕ ╨╜╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М ╨╜╨░╨╣╤В╨╕ ╨┤╨╛╤Б╤В╤Г╨┐╨╜╤Л╨╣ ╨╝╨╡╤В╨╛╨┤ ╤А╨░╤Б╤И╨╕╤А╨╡╨╜╨╕╤П "AddEnvironmentVariables", ╨┐╤А╨╕╨╜╨╕╨╝╨░╤О╤Й╨╕╨╣ ╤В╨╕╨┐ "IConfigurationBuilder" ╨▓ ╨║╨░╤З╨╡╤Б╤В╨▓╨╡ ╨┐╨╡╤А╨▓╨╛╨│╨╛ ╨░╤А╨│╤Г╨╝╨╡╨╜╤В╨░ (╨▓╨╛╨╖╨╝╨╛╨╢╨╜╨╛, ╨┐╤А╨╛╨┐╤Г╤Й╨╡╨╜╨░ ╨┤╨╕╤А╨╡╨║╤В╨╕╨▓╨░ using ╨╕╨╗╨╕ ╤Б╤Б╤Л╨╗╨║╨░ ╨╜╨░ ╤Б╨▒╨╛╤А╨║╤Г). [C:\Users\SystemX\Desktop\Diplom\Launcher\Launcher.csproj]
+    ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
+    ╨Ю╤И╨╕╨▒╨╛╨║: 1
+
+╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.13
